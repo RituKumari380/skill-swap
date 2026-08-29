@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - SkillSwap</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+.navbar{
+    background:#6c63ff;
+    color:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.container{
+    width:80%;
+    margin:30px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    background:#6c63ff;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+    margin-right:10px;
+}
+
+button:hover{
+    background:#5548e0;
+}
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    <h2>SkillSwap</h2>
+    <h3>Welcome, Ritu</h3>
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>React</li>
+        </ul>
+
+        <button>Add Skill</button>
+    </div>
+
+    <div class="card">
+        <h2>Skills I Want To Learn</h2>
+        <ul>
+            <li>Java</li>
+            <li>MongoDB</li>
+        </ul>
+
+        <button>Add Learning Skill</button>
+    </div>
+
+    <div class="card">
+        <h2>Find Study Partners</h2>
+        <p>Find students who can teach you.</p>
+
+        <button>Find Partners</button>
+    </div>
+
+</div>
+
+</body>
+</html>

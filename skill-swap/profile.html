@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+.container{
+width:50%;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+text-align:center;
+color:#6c63ff;
+margin-bottom:20px;
+}
+
+label{
+display:block;
+margin-top:15px;
+font-weight:bold;
+}
+
+input, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+width:100%;
+padding:12px;
+margin-top:20px;
+background:#6c63ff;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#5146d8;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>My Profile</h1>
+
+<form>
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter Name">
+
+<label>College Name</label>
+<input type="text" placeholder="Enter College">
+
+<label>Branch</label>
+<input type="text" placeholder="CSE">
+
+<label>Skills I Know</label>
+<textarea rows="3"
+placeholder="HTML, CSS, React"></textarea>
+
+<label>Skills I Want To Learn</label>
+<textarea rows="3"
+placeholder="Java, MongoDB"></textarea>
+
+<button type="submit">
+Save Profile
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

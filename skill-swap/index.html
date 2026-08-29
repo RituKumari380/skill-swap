@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Swap Platform</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+        }
+
+        nav{
+            background:#6c63ff;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 50px;
+        }
+
+        nav ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:white;
+        }
+
+        .hero h1{
+            font-size:48px;
+            color:#333;
+        }
+
+        .hero p{
+            margin-top:15px;
+            font-size:20px;
+            color:gray;
+        }
+
+        .btn{
+            margin-top:25px;
+            padding:12px 25px;
+            border:none;
+            background:#6c63ff;
+            color:white;
+            border-radius:5px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        .features{
+            padding:50px;
+            text-align:center;
+        }
+
+        .features h2{
+            margin-bottom:30px;
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3{
+            margin-bottom:10px;
+            color:#6c63ff;
+        }
+
+        footer{
+            background:#333;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>SkillSwap</h2>
+
+        <ul>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="profile.html">profile</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="partner.html">partner</a></li>
+            <!-- <button onclick="login" href='login.html'">Login</button> -->
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Learn Together, Grow Together</h1>
+
+        <p>
+            Share your skills and learn new skills from students around you.
+        </p>
+
+        <button class="btn">Get Started</button>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>Our Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Skill Sharing</h3>
+                <p>Teach others what you know.</p>
+            </div>
+
+            <div class="card">
+                <h3>Find Partners</h3>
+                <p>Connect with students having similar interests.</p>
+            </div>
+
+            <div class="card">
+                <h3>Learn New Skills</h3>
+                <p>Grow your knowledge with community learning.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SkillSwap Platform | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
